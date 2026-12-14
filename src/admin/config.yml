@@ -19,7 +19,7 @@ i18n:
   structure: multiple_folders
   locales: [en-CA, fr-CA]
   default_locale: en-CA
-  save_all_locales: false
+  initial_locales: all
 output:
   omit_empty_optional_fields: false
 collections:
