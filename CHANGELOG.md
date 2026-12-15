@@ -1,5 +1,18 @@
 # Changelog
 
+## [2026.12.0](https://github.com/inclusive-design/idrc/compare/v2026.10.1...v2026.12.0) (2026-12-15)
+
+
+### Bug Fixes
+
+* update sveltia config to use initial_locales option ([#1408](https://github.com/inclusive-design/idrc/issues/1408)) ([1e54b90](https://github.com/inclusive-design/idrc/commit/1e54b905fb87f20b188622b4f622b0d4acc91b23))
+
+
+### Miscellaneous Chores
+
+* **release:** bump version ([5703895](https://github.com/inclusive-design/idrc/commit/5703895cc5c7d27060679dad0185ff3c164dc11b))
+* **release:** bump version ([68a6622](https://github.com/inclusive-design/idrc/commit/68a662213a3b000a8122a9074852c2a4212a6525))
+
 ## [2026.10.1](https://github.com/inclusive-design/idrc/compare/v2026.10.0...v2026.10.1) (2026-10-28)
 
 
