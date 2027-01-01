@@ -1,5 +1,12 @@
 # Changelog
 
+## [2027.1.0](https://github.com/inclusive-design/idrc/compare/v2026.12.0...v2027.1.0) (2027-01-01)
+
+
+### Miscellaneous Chores
+
+* **release:** bump version ([58ced55](https://github.com/inclusive-design/idrc/commit/58ced55e066e577dd39a4aa29de9b5ce7cecb23d))
+
 ## [2026.12.0](https://github.com/inclusive-design/idrc/compare/v2026.10.1...v2026.12.0) (2026-12-15)
 
 
